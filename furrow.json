@@ -1,0 +1,5 @@
+{
+  "world": "furrow/world.mjs",
+  "tasks": "furrow.tasks.json",
+  "url": "http://localhost:3045"
+}

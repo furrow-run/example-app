@@ -1,0 +1,16 @@
+{
+  "name": "furrow-example-app",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Tasklet: a tiny project and to-do SaaS, with Furrow plugged in.",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "@furrow-run/sdk": "^0.2.0"
+  },
+  "license": "MIT"
+}
